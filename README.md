@@ -9,7 +9,7 @@ Use it for product search boxes, filtered listings and autocomplete.
 ## Install
 
 ```bash
-dotnet add package abderrelmsd.Compass
+dotnet add package Abderrelmsd.Compass
 ```
 
 ## Quick start
