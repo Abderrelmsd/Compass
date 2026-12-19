@@ -4,6 +4,7 @@
     <PackageProjectUrl>https://github.com/Abderrelmsd/Compass</PackageProjectUrl>
     <PackageId>Compass</PackageId>
     <Description>Tenant-scoped business search on Cistern + Strata: relevance ranking, faceting and highlighting, with strict per-tenant isolation.</Description>
+    <PackageTags>dotnet;csharp;search;multi-tenant;faceted-search;full-text-search</PackageTags>
     <RootNamespace>Compass</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
